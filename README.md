@@ -1,4 +1,4 @@
-## Preface
+# Preface
 
 As we all know, open courses generally do not welcome the public release of solutions to course assignments. However, I looked into it and found that starting from 2023, Gitlet is no longer used as an assignment in UC Berkeley’s CS61B course, so I suppose it’s fine to make it public now.
 
