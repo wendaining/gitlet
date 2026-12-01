@@ -1,0 +1,29 @@
+# Java build outputs
+*.class
+/bin/
+/classes/
+/out/
+/target/
+/gitlet/sentinel
+
+# Local Gitlet repositories
+.gitlet/
+
+# IDE settings
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS metadata and editor backups
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
